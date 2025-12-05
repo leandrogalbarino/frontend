@@ -1,0 +1,11 @@
+.buttonStyle {
+  background-color: #6832e4;
+  width: 150px;
+  font-weight: bolder;
+  font-size: 18px;
+  transition: background-color .5s;
+}
+
+.buttonStyle:hover{
+  background-color: #322453;
+}

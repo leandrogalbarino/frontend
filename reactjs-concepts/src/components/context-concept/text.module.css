@@ -1,0 +1,17 @@
+.title{
+  font-size: 50px;
+  padding: 10px;
+}
+
+
+h1.light {
+  border: 3px solid pink;
+  background-color: white;
+  color: pink;
+}
+
+h1.black {
+  border: 3px solid white;
+  background-color: #18181821;
+  color: 'blue';
+}
